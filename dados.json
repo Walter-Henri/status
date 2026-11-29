@@ -2,7 +2,7 @@
   "metadata": {
     "titulo": "Atualização de Progresso",
     "subtitulo": "Projeto PaperWorlds",
-    "versao": "1.3.14",
+    "versao": "1.3.17",
     "data_atualizacao": "2026-11-29",
     "icone": "📊"
   },
@@ -54,7 +54,7 @@
         {
           "titulo": "Otimização de Desempenho",
           "descricao": "Aprimorar o gerenciamento de memoria, aplicar o uso de Mult-Threads ",
-          "status": "em_andamento"
+          "status": "concluido"
         },
         {
           "titulo": "10 skins selecionáveis",

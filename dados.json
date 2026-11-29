@@ -49,7 +49,7 @@
         {
           "titulo": "OTIMIZAR REGRAS DE RENASCIMENTO",
           "descricao": "Aproveita a regra que limita o renascimento, em areas não conquistadas, dos BOTs/PLAYER, para acionar o gatilho de GAME-OVER, ",
-          "status": "em_andamento"
+          "status": "concluido"
         },        
         {
           "titulo": "Otimização de Desempenho",

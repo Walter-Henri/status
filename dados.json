@@ -25,7 +25,7 @@
         },
         {
           "titulo": "README.md",
-          "descricao": "Atualizado para v1.3.23 com link direto para o painel de status (https://status-weld-phi.vercel.app/) e instruções de execução.",
+          "descricao": "Atualizado com badge v1.3.1, link para CHANGELOG.md e contagem real de testes (53 testes).",
           "status": "concluido"
         },
         {
@@ -35,12 +35,22 @@
         },
         {
           "titulo": "Suite de testes automatizados",
-          "descricao": "Atualizada para v1.3.23 (49/49 em run_tests.py e 63 testes em pytest com pytest.ini, AABB e radius em _FakeEntity/_FakeTrail).",
+          "descricao": "35 testes automatizados com 0 falhas.",
           "status": "concluido"
         },
         {
-          "titulo": "GitHub Actions e .gitignore",
-          "descricao": "Workflow em pt-BR com espera de 3 minutos, execução de run_tests.py + pytest, remoção automática de __pycache__ e .gitignore configurado.",
+          "titulo": "Atualização da suíte de testes e pytest.ini (v1.3.23)",
+          "descricao": "Alinhamento completo de run_tests.py (49/49) e pytest (63 testes) com AABB/radius em test_collision.py e métodos atuais do SpriteManager.",
+          "status": "concluido"
+        },
+        {
+          "titulo": "Workflow GitHub Actions em pt-BR e .gitignore",
+          "descricao": "Workflow com espera de 3 minutos, execução de run_tests.py + pytest, remoção automática de __pycache__ e .gitignore configurado.",
+          "status": "concluido"
+        },
+        {
+          "titulo": "Link do painel de status no README.md",
+          "descricao": "Adicionado link direto para https://status-weld-phi.vercel.app/ e atualizadas referências da versão 1.3.23 em index.html e docs.",
           "status": "concluido"
         }
       ]
@@ -53,17 +63,17 @@
       "itens": [
         {
           "titulo": "OTIMIZAR REGRAS DE RENASCIMENTO",
-          "descricao": "Aproveita a regra que limita o renascimento, em areas não conquistadas, dos BOTs/PLAYER, para acionar o gatilho de GAME-OVER.",
+          "descricao": "Aproveita a regra que limita o renascimento, em areas não conquistadas, dos BOTs/PLAYER, para acionar o gatilho de GAME-OVER, ",
           "status": "concluido"
         },
         {
           "titulo": "Otimização de Desempenho",
-          "descricao": "Aprimorar o gerenciamento de memoria, aplicar o uso de Mult-Threads.",
+          "descricao": "Aprimorar o gerenciamento de memoria, aplicar o uso de Mult-Threads ",
           "status": "concluido"
         },
         {
-          "titulo": "14 skins selecionáveis (10 padrão + 4 natalinas)",
-          "descricao": "Skins padrão mais 4 personagens natalinos (Papai Noel, Elfo, Rena, Boneco Neve).",
+          "titulo": "10 skins selecionáveis",
+          "descricao": "Skins com cores únicas para personalização.",
           "status": "concluido"
         },
         {
@@ -118,7 +128,7 @@
         },
         {
           "titulo": "Geração do mapa",
-          "descricao": "Mapas carregados assumindo o formato dos estados do Brasil.",
+          "descricao": "Mapas carregados não estão assumindo o formato dos estados do Brasil como esperado.",
           "status": "concluido"
         },
         {
@@ -138,12 +148,17 @@
         },
         {
           "titulo": "Conquista de território de jogadores eliminados",
-          "descricao": "Mecânica de roubo e transferência do território de adversários eliminados para o Player ou Bot responsável pela eliminação.",
+          "descricao": "Implementar a mecânica de roubo e transferência do território de adversários eliminados para o Player ou Bot responsável pela eliminação, atualizando a propriedade real das áreas, pontuação e representação visual do mapa.",
           "status": "concluido"
         },
         {
           "titulo": "Deslizamento inteligente nas barreiras do mapa",
-          "descricao": "Movimentação adaptativa para Players e Bots nas barreiras externas dos mapas estaduais.",
+          "descricao": "Implementar movimentação adaptativa para Players e Bots nas barreiras externas dos mapas estaduais. Os personagens deverão deslizar suavemente acompanhando o contorno geométrico real, preservando a aceleração e a velocidade tangencial, sem ficarem presos, travados ou atravessarem os limites.",
+          "status": "concluido"
+        },
+        {
+          "titulo": "Skins natalinas temáticas",
+          "descricao": "Adição de 4 personagens natalinos inspirados na tela inicial (Papai Noel, Elfo, Rena e Boneco Neve) em game_config.py e sprites.json.",
           "status": "concluido"
         }
       ]
@@ -160,28 +175,18 @@
           "status": "concluido"
         },
         {
-          "titulo": "Qualidade gráfica e Tela Cheia (F11)",
-          "descricao": "Filtragem bilinear (SDL_RENDER_SCALE_QUALITY=1), VSync e correção do crash no F11 usando pygame.display.toggle_fullscreen().",
-          "status": "concluido"
-        },
-        {
-          "titulo": "Compatibilidade NumPy 2.x",
-          "descricao": "Correção de OverflowError em np.uint32(map_rgb(...) & 0xFFFFFFFF) na inicialização da partida.",
-          "status": "concluido"
-        },
-        {
-          "titulo": "Sistema de partículas e Neve",
-          "descricao": "Efeitos visuais para ações do jogo e partículas de neve sazonais no Tema Natalino.",
+          "titulo": "Sistema de partículas",
+          "descricao": "Efeitos visuais para ações do jogo.",
           "status": "concluido"
         },
         {
           "titulo": "Arquitetura modular",
-          "descricao": "Responsabilidades separadas entre módulos, incluindo ThemeManager (Observer) e ui_theme.py.",
+          "descricao": "Responsabilidades separadas entre módulos.",
           "status": "concluido"
         },
         {
           "titulo": "Sistema de sprites",
-          "descricao": "Via assets/data/sprites.json com cache, list_sprites(), validate_assets(), preload automático, fundos e skins natalinas.",
+          "descricao": "Via assets/data/sprites.json com cache e fallback seguro.",
           "status": "concluido"
         },
         {
@@ -191,7 +196,7 @@
         },
         {
           "titulo": "Estabilização da movimentação e física em 60 FPS",
-          "descricao": "Movimentação, aceleração, colisões e animações utilizando delta time com limite de 60 FPS.",
+          "descricao": "Revisar e garantir que movimentação, aceleração, colisões e animações utilizem delta time, mantendo comportamento consistente independentemente da taxa de atualização. Preservar o limite máximo de 60 FPS já implementado.",
           "status": "concluido"
         },
         {
@@ -206,12 +211,37 @@
         },
         {
           "titulo": "Salvamento automático",
-          "descricao": "Progresso e tema selecionado salvos em JSON (territorio_save.json).",
+          "descricao": "Progresso salvo em JSON.",
           "status": "concluido"
         },
         {
-          "titulo": "Scripts iniciar.sh e iniciar.bat",
-          "descricao": "Instalação e inicialização para Ubuntu e Windows (CRLF + .gitattributes), com limpeza opcional de __pycache__ e pausa em erro.",
+          "titulo": "Script iniciar.sh",
+          "descricao": "Instalação e inicialização para Ubuntu.",
+          "status": "concluido"
+        },
+        {
+          "titulo": "Script iniciar.bat para Windows e limpeza de __pycache__",
+          "descricao": "Criado iniciar.bat (CRLF + .gitattributes) com ambiente virtual .venv e limpeza opcional de __pycache__ em iniciar.bat e iniciar.sh.",
+          "status": "concluido"
+        },
+        {
+          "titulo": "Correção de OverflowError com NumPy 2.x",
+          "descricao": "Aplicada máscara & 0xFFFFFFFF em np.uint32(map_rgb(...)) em game.py para evitar crash ao iniciar partida.",
+          "status": "concluido"
+        },
+        {
+          "titulo": "Qualidade gráfica e Tela Cheia (F11)",
+          "descricao": "Ativada filtragem bilinear (SDL_RENDER_SCALE_QUALITY=1), VSync e pygame.display.toggle_fullscreen() para alternar tela cheia sem crash.",
+          "status": "concluido"
+        },
+        {
+          "titulo": "Gerenciador de Temas (ThemeManager) e persistência",
+          "descricao": "Padrão Observer em theme_manager.py com salvamento automático do tema escolhido em territorio_save.json.",
+          "status": "concluido"
+        },
+        {
+          "titulo": "Evolução do sprites.json e SpriteManager",
+          "descricao": "Mapeamento dos 5 fundos de assets/sprites/backgrounds, entradas de skins natalinas, limpeza de cache no reload, list_sprites(), validate_assets() e preload automático.",
           "status": "concluido"
         }
       ]
@@ -228,33 +258,13 @@
           "status": "concluido"
         },
         {
-          "titulo": "Indicador de vidas (4 corações vetoriais)",
-          "descricao": "Substituição de glifos Unicode por corações vetoriais nítidos no HUD.",
-          "status": "concluido"
-        },
-        {
-          "titulo": "Botão e Menu Pop-up de Pausa",
-          "descricao": "Ícone vetorial (⏸) reposicionado antes de Vivos e menu pop-up responsivo (Continuar Jogando, Voltar ao Menu Principal, Fechar o Jogo Completamente).",
-          "status": "concluido"
-        },
-        {
-          "titulo": "Sistema de Temas (Padrão vs. Natalino)",
-          "descricao": "Menu Principal > Configurações > Temas com troca em tempo real, persistência, fundos natalinos, ocultação do título padrão no menu natalino e UI adaptada.",
-          "status": "concluido"
-        },
-        {
-          "titulo": "Redesign responsivo de Como Jogar e Game Over",
-          "descricao": "Uso de fit_text(), draw_panel() e draw_button() para eliminar cortes e sobreposições de texto.",
-          "status": "concluido"
-        },
-        {
           "titulo": "Indicador de direção",
           "descricao": "Círculo com seta indicando a posição/direção do Player.",
           "status": "concluido"
         },
         {
           "titulo": "Indicador animado de identificação do Player",
-          "descricao": "Círculo pulsante com seta apontando para o personagem controlado no início e após ressurreição.",
+          "descricao": "Adicionar círculo pulsante ou piscante com seta apontando para o personagem efetivamente controlado. Ativar automaticamente no início da partida e após cada ressurreição, acompanhando o personagem por no máximo 2 segundos. Não exibir para os Bots.",
           "status": "concluido"
         },
         {
@@ -264,7 +274,27 @@
         },
         {
           "titulo": "Renomeação do jogo",
-          "descricao": "Alteração da identidade e do nome do jogo de PAPER.IO para PaperWorlds.",
+          "descricao": "Alteração da identidade e do nome do jogo de PAPER.IO para PaperWorlds, incluindo tela inicial, menus, carregamento, identificação da janela e metadados pertinentes.",
+          "status": "concluido"
+        },
+        {
+          "titulo": "Indicador de vidas com 4 corações vetoriais",
+          "descricao": "Desenho vetorial nítido de 4 corações na barra superior do HUD, substituindo glifos Unicode.",
+          "status": "concluido"
+        },
+        {
+          "titulo": "Botão de Pausa vetorial e Menu Pop-up de Pausa",
+          "descricao": "Ícone vetorial (⏸) posicionado antes de Vivos no HUD e pop-up responsivo com Continuar Jogando, Voltar ao Menu Principal e Fechar o Jogo Completamente.",
+          "status": "concluido"
+        },
+        {
+          "titulo": "Menu Configurações > Temas (Padrão vs. Natalino)",
+          "descricao": "Seleção de tema em tempo real no menu Configurações, fundos natalinos, flocos de neve, detalhe de neve nos painéis/botões e ocultação do título padrão no menu natalino.",
+          "status": "concluido"
+        },
+        {
+          "titulo": "Redesign responsivo dos menus e pop-ups (ui_theme.py)",
+          "descricao": "Sistema de tema compartilhado com fit_text(), draw_panel() e draw_button() corrigindo cortes de texto em Como Jogar, Pausa e Game Over/Vitória.",
           "status": "concluido"
         }
       ]

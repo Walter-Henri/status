@@ -51,18 +51,18 @@
           "titulo": "Link do painel de status no README.md"
         },
         {
-          "descricao": "Página única (991 linhas) com árvore arquitetural navegável, inventário de módulos, fluxo de partida e grafo de dependências, servida em https://arvore-paper.vercel.app/ e atualizada para a v1.4.5.",
+          "descricao": "Página única (1029 linhas) com árvore arquitetural navegável, inventário de módulos, fluxo de partida e grafo de dependências, servida em https://arvore-paper.vercel.app/ e atualizada para a v1.4.5.",
           "status": "concluido",
           "titulo": "Site de arquitetura interativa (index.html)"
         },
         {
-          "descricao": "Código e documentação enviados para github.com/Walter-Henri/Paper.io: 4 commits na v1.4.4 e 2 commits na v1.4.5 (feat temas Arte GIF + docs), todos em português com [skip ci], autor Walter-Henri. README detalhado enviado no commit f0ec333.",
+          "descricao": "Código e documentação enviados para github.com/Walter-Henri/Paper.io: 4 commits na v1.4.4 e 4 commits na v1.4.5 (feat temas Arte GIF, docs 1.4.5, README detalhado f0ec333 e site bd4c91c), todos em português com [skip ci], autor Walter-Henri. Tag v1.4.5 enviada junto, apontando para bd4c91c.",
           "status": "concluido",
           "titulo": "Pushes ao GitHub (v1.4.4 e v1.4.5)"
         },
         {
-          "descricao": "Tag anotada v1.4.5 criada localmente apontando para o HEAD f0ec333; envio ao remoto aguardando confirmação.",
-          "status": "pendente",
+          "descricao": "Tag anotada v1.4.5 criada e enviada ao remoto, apontando para o commit bd4c91c (HEAD atual: README detalhado e index.html do site atualizados). Tagger Walter-Henri.",
+          "status": "concluido",
           "titulo": "Tag v1.4.5 no GitHub"
         },
         {
@@ -207,6 +207,16 @@
           "descricao": "Rótulos que transbordavam dos botões, título/subtítulo sobrepostos e botão 'Desenhar Skin' cortado, corrigidos com fit_text e retângulos reais.",
           "status": "concluido",
           "titulo": "Correção dos menus do Tema Padrão"
+        },
+        {
+          "titulo": "Músicas do jogo e do menu",
+          "descricao": "AudioManager toca música de fundo com pygame.mixer.music: music_menu.ogg no menu e music_jogo.ogg na partida, em loop e volume 0.15; tecla M alterna o som.",
+          "status": "concluido"
+        },
+        {
+          "titulo": "Combo Expansão + Bomba",
+          "descricao": "Com a Expansão ativa, o raio da Bomba dobra junto (90 px × size_multiplier): a Bomba conquista uma área maior. Coletar o mesmo efeito reinicia o tempo, sem acumular.",
+          "status": "concluido"
         }
       ],
       "nome": "Gameplay, Bots e Mapas"
@@ -386,6 +396,16 @@
           "descricao": "Sistema de tema compartilhado com fit_text(), draw_panel() e draw_button() corrigindo cortes de texto em Como Jogar, Pausa e Game Over/Vitória.",
           "status": "concluido",
           "titulo": "Redesign responsivo dos menus e pop-ups (ui_theme.py)"
+        },
+        {
+          "titulo": "Sprites originais criados pela equipe",
+          "descricao": "Ícones SVG dos coletáveis e artes dos menus criados pela equipe; arquivo KENNEY_LICENSE.txt removido do repositório e referências a Kenney retiradas dos sprites. As fontes Kenney Future continuam em uso.",
+          "status": "concluido"
+        },
+        {
+          "titulo": "Minimapa no HUD",
+          "descricao": "Minimapa no canto da tela com as posições de todas as entidades e a coloração do território; atualizado na v1.3.41 junto com os coletáveis e o fundo do menu.",
+          "status": "concluido"
         }
       ],
       "nome": "UI / UX e Identidade"

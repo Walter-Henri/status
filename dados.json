@@ -21,7 +21,7 @@
           "titulo": "ARCHITECTURE.md"
         },
         {
-          "descricao": "701 linhas com badge v1.6.2, imagens reais do jogo (menu, gameplay, lobby, vitória, derrota, seleção de skin, editor de skin personalizada), como jogar, tabela de coletáveis com efeitos e durações, as 27 fases, aviso de projeto em evolução aceitando reportes de bugs, dicas e críticas, e contagem real de testes (280 passed).",
+          "descricao": "701 linhas com badge v1.6.6, imagens reais do jogo (menu, gameplay, lobby, vitória, derrota, seleção de skin, editor de skin personalizada), como jogar, tabela de coletáveis com efeitos e durações, as 27 fases, aviso de projeto em evolução aceitando reportes de bugs, dicas e críticas, e contagem real de testes (286 passed).",
           "status": "concluido",
           "titulo": "README.md"
         },
@@ -31,7 +31,7 @@
           "titulo": "DOCUMENTACAO.md"
         },
         {
-          "descricao": "280 testes pytest, 0 falhas.",
+          "descricao": "286 testes pytest, 0 falhas.",
           "status": "concluido",
           "titulo": "Suite de testes automatizados"
         },
@@ -76,9 +76,9 @@
           "titulo": "Roteiro de apresentação"
         },
         {
-          "descricao": "Código e documentação enviados para github.com/Walter-Henri/Paper.io: memória persistente e correções (v1.5.0), autoatualização nos scripts, botão de créditos (v1.6.0) e redesenho do botão de créditos no padrão visual do jogo (v1.6.2), commits em português com [skip ci], autor Walter-Henri.",
+          "descricao": "Código e documentação enviados para github.com/Walter-Henri/Paper.io: memória persistente e correções (v1.5.0), autoatualização nos scripts, botão de créditos (v1.6.0), redesenhos do botão de créditos (v1.6.2 e v1.6.6) e rastro/território nas cores da skin personalizada (v1.6.4), commits em português com [skip ci], autor Walter-Henri.",
           "status": "concluido",
-          "titulo": "Pushes ao GitHub (v1.5.0 a v1.6.2)"
+          "titulo": "Pushes ao GitHub (v1.5.0 a v1.6.6)"
         },
         {
           "descricao": "Correção de bugs avança +2 no PATCH; nova feature avança +1 no MINOR e zera o PATCH; feature com correções relacionadas prioriza o MINOR. Aplicada em 1.4.5 → 1.5.0 (progresso/autosave) → 1.6.0 (créditos).",
@@ -86,7 +86,7 @@
           "titulo": "Regra de versionamento do projeto"
         },
         {
-          "descricao": "dados.json do painel atualizado para a v1.6.2 com as features, correções e contadores recentes (280 testes, 35 módulos).",
+          "descricao": "dados.json do painel atualizado para a v1.6.6 com as features, correções e contadores recentes (286 testes, 35 módulos).",
           "status": "concluido",
           "titulo": "Painel de status atualizado (dados.json)"
         }
@@ -252,6 +252,11 @@
           "descricao": "Dezenas de correções reproduzidas e testadas: jogador morto coletando power-up, bots travando em coleta/retorno, revanche LAN injogável, desconexão virando zumbi, save corrompido derrubando o boot e combo Expansão+Bomba no LAN, entre outras.",
           "status": "concluido",
           "titulo": "Auditoria completa e correções de gameplay"
+        },
+        {
+          "descricao": "Rastro e área conquistada herdam as cores reais do desenho da skin personalizada: primária é a cor mais frequente e secundária a segunda mais frequente (antes era a média dos pixels, que gerava cor inexistente no personagem). Território na primária escurecida, rastro em três passadas, minimapa/ranque/HUD acompanhando; prévia do editor fiel à partida.",
+          "status": "concluido",
+          "titulo": "Rastro e território nas cores da skin personalizada"
         }
       ],
       "nome": "Gameplay, Bots e Mapas"
@@ -498,7 +503,7 @@
           "titulo": "Ícones desenhados no lugar de glifos ausentes"
         },
         {
-          "descricao": "Botão '? CRÉDITOS' retangular no padrão visual dos botões do menu (sprite amarelo do COMO JOGAR, gradiente e brilho) no canto inferior direito, com pulso de coração só na inicialização (~5 s) e brilho sutil persistente; abre modal com a equipe do Grupo 9, Walter Henrique <whsv> em destaque como desenvolvedor principal, data da apresentação 11/12/2026 e data da última atualização.",
+          "descricao": "Botão quadrado 56×56 com design próprio no canto inferior direito: placa azul-marinho com gradiente e brilho, moldura dourada em camadas com rebites nos cantos e '?' grande centralizado, pulsante só na inicialização (~5 s) e com brilho sutil persistente; abre modal com a equipe do Grupo 9, Walter Henrique <whsv> em destaque como desenvolvedor principal, data da apresentação 11/12/2026 e data da última atualização.",
           "status": "concluido",
           "titulo": "Botão de Créditos na tela inicial"
         }
@@ -511,6 +516,6 @@
     "icone": "📊",
     "subtitulo": "Projeto PaperWorlds",
     "titulo": "Atualização de Progresso",
-    "versao": "1.6.2"
+    "versao": "1.6.6"
   }
 }

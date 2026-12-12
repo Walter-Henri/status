@@ -11,27 +11,27 @@
           "titulo": "Clean-up"
         },
         {
-          "descricao": "389 linhas com histórico das versões 1.0.0 a 1.4.5, resumo, bugs conhecidos e versionamento semântico.",
+          "descricao": "414 linhas com histórico das versões 1.0.0 a 1.6.0, resumo, bugs conhecidos e versionamento semântico (regra: feature = MINOR +1, correção = PATCH +2).",
           "status": "concluido",
           "titulo": "CHANGELOG.md"
         },
         {
-          "descricao": "451 linhas, 32 módulos em src/, 27 classes, FSM dos bots, pipeline de power-ups, fallback de sprites, multiplayer LAN e histórico de bugfixes.",
+          "descricao": "451 linhas, 35 módulos em src/, 27 classes, FSM dos bots, pipeline de power-ups, fallback de sprites, multiplayer LAN, memória persistente em progresso/ e histórico de bugfixes.",
           "status": "concluido",
           "titulo": "ARCHITECTURE.md"
         },
         {
-          "descricao": "434 linhas com badge v1.4.5, imagens reais do jogo (menu, gameplay, lobby, vitória, derrota, seleção de skin), como jogar, tabela de coletáveis com efeitos e durações, as 27 fases e contagem real de testes (165 passed).",
+          "descricao": "701 linhas com badge v1.6.0, imagens reais do jogo (menu, gameplay, lobby, vitória, derrota, seleção de skin, editor de skin personalizada), como jogar, tabela de coletáveis com efeitos e durações, as 27 fases, aviso de projeto em evolução aceitando reportes de bugs, dicas e críticas, e contagem real de testes (280 passed).",
           "status": "concluido",
           "titulo": "README.md"
         },
         {
-          "descricao": "138 linhas com marca TerritórIO, territorio_save.json e notas da v1.4.5.",
+          "descricao": "141 linhas com marca TerritórIO, territorio_save.json, progresso/ e notas da v1.6.0.",
           "status": "concluido",
           "titulo": "DOCUMENTACAO.md"
         },
         {
-          "descricao": "165 testes pytest, 0 falhas.",
+          "descricao": "280 testes pytest, 0 falhas.",
           "status": "concluido",
           "titulo": "Suite de testes automatizados"
         },
@@ -51,7 +51,7 @@
           "titulo": "Link do painel de status no README.md"
         },
         {
-          "descricao": "Página única (1029 linhas) com árvore arquitetural navegável, inventário de módulos, fluxo de partida e grafo de dependências, servida em https://arvore-paper.vercel.app/ e atualizada para a v1.4.5.",
+          "descricao": "Página única (1029 linhas) com árvore arquitetural navegável, inventário de módulos, fluxo de partida e grafo de dependências, servida em https://arvore-paper.vercel.app/ e atualizada para a v1.6.0.",
           "status": "concluido",
           "titulo": "Site de arquitetura interativa (index.html)"
         },
@@ -66,14 +66,29 @@
           "titulo": "Tag v1.4.5 no GitHub"
         },
         {
-          "descricao": "Deck PaperWorld com design inspirado no jogo (papel quadriculado, cores das skins): objetivos, divisão de trabalho, organização (Telegram), ferramentas, estrutura, desafios, telas, temas do jogo e itens coletáveis.",
+          "descricao": "Deck PaperWorld com design inspirado no jogo (papel quadriculado, cores das skins): objetivos, divisão de trabalho, organização (Telegram), ferramentas, estrutura, desafios, telas, temas do jogo, itens coletáveis, multiplayer LAN e encerramento.",
           "status": "concluido",
-          "titulo": "Apresentação do Grupo 9 (10 slides)"
+          "titulo": "Apresentação do Grupo 9 (12 slides)"
         },
         {
           "descricao": "Roteiro técnico em DOCX (11 páginas, 18–22 min): lógicas do jogo, arquitetura e classes, bibliotecas externas, IA dos bots, multiplayer LAN e skins personalizadas.",
           "status": "concluido",
           "titulo": "Roteiro de apresentação"
+        },
+        {
+          "descricao": "Código e documentação enviados para github.com/Walter-Henri/Paper.io: memória persistente e correções (v1.5.0), autoatualização nos scripts e botão de créditos (v1.6.0), commits em português com [skip ci], autor Walter-Henri.",
+          "status": "concluido",
+          "titulo": "Pushes ao GitHub (v1.5.0 e v1.6.0)"
+        },
+        {
+          "descricao": "Correção de bugs avança +2 no PATCH; nova feature avança +1 no MINOR e zera o PATCH; feature com correções relacionadas prioriza o MINOR. Aplicada em 1.4.5 → 1.5.0 (progresso/autosave) → 1.6.0 (créditos).",
+          "status": "concluido",
+          "titulo": "Regra de versionamento do projeto"
+        },
+        {
+          "descricao": "dados.json do painel atualizado para a v1.6.0 com as features, correções e contadores recentes (280 testes, 35 módulos).",
+          "status": "concluido",
+          "titulo": "Painel de status atualizado (dados.json)"
         }
       ],
       "nome": "Documentação e Testes"
@@ -194,7 +209,7 @@
           "titulo": "Tema natalino (sem skins natalinas)"
         },
         {
-          "descricao": "Desenhe a própria skin em grade 16×16 com paleta de 12 cores e borracha; salva em custom_skin.png e aparece como skin id 99 (Personalizada). Fica fora do lobby LAN.",
+          "descricao": "Desenhe a própria skin em grade 16×16 com paleta de 12 cores, pincel, balde de tinta (flood fill), borracha, Ctrl+Z e pré-visualização real em partida em tempo real; salva em progresso/skin_personalizada/ e aparece como skin id 99 (Personalizada), inclusive no card da tela de seleção. Fica fora do lobby LAN.",
           "status": "concluido",
           "titulo": "Editor de skin personalizada"
         },
@@ -217,6 +232,26 @@
           "titulo": "Combo Expansão + Bomba",
           "descricao": "Com a Expansão ativa, o raio da Bomba dobra junto (90 px × size_multiplier): a Bomba conquista uma área maior. Coletar o mesmo efeito reinicia o tempo, sem acumular.",
           "status": "concluido"
+        },
+        {
+          "descricao": "Raio do personagem 9 → 11 (+22% no diâmetro) e rastro acompanhando (largura 5 → 6), com cabeças de todas as skins alinhadas em 28 px de diâmetro — inclusive a personalizada, que era menor — para visualizar melhor as skins. Expansão dobra a partir do novo base (raio 22).",
+          "status": "concluido",
+          "titulo": "Personagem maior em partida"
+        },
+        {
+          "descricao": "A porcentagem de território era relida depois da transferência/limpeza do território do eliminado e aparecia sempre 0.0%. Agora congela no momento exato da derrota e exibe o valor real com 1 casa decimal no game over, no ranque e no recorde.",
+          "status": "concluido",
+          "titulo": "Porcentagem do Game Over corrigida"
+        },
+        {
+          "descricao": "O territorio_save.json versionado trazia recorde de 100.0 e o menu ficava preso em 100%. Agora o recorde começa em 0.0% sem salvamento, a unidade é porcentagem 0–100 em todo o caminho e o menu exibe o recorde real salvo.",
+          "status": "concluido",
+          "titulo": "Recorde do menu corrigido"
+        },
+        {
+          "descricao": "Dezenas de correções reproduzidas e testadas: jogador morto coletando power-up, bots travando em coleta/retorno, revanche LAN injogável, desconexão virando zumbi, save corrompido derrubando o boot e combo Expansão+Bomba no LAN, entre outras.",
+          "status": "concluido",
+          "titulo": "Auditoria completa e correções de gameplay"
         }
       ],
       "nome": "Gameplay, Bots e Mapas"
@@ -250,6 +285,26 @@
           "descricao": "Cor = skin_idx (0–9); host é autoridade (primeiro a chegar vence), join com cor ocupada ganha a primeira livre, troca/saída/desconexão libera a cor; bots usam só cores livres.",
           "status": "concluido",
           "titulo": "Seleção exclusiva de cores no multiplayer"
+        },
+        {
+          "descricao": "Cabeça torta em relação ao rastro, território inicial invisível ao nascer e rastro cortado longe da área conquistada corrigidos: rastro inteiro no snapshot, snap de posição no 1º snapshot e no respawn, correção de predição mais firme e extrapolação do jogador remoto.",
+          "status": "concluido",
+          "titulo": "Correção visual do jogador remoto"
+        },
+        {
+          "descricao": "O overlay de território do host nascia vazio por dupla inicialização dos caches de renderização; a área inicial do anfitrião agora aparece desde o início da partida.",
+          "status": "concluido",
+          "titulo": "Área inicial do anfitrião visível"
+        },
+        {
+          "descricao": "Teclado do cliente interpretado igual ao do anfitrião, fila de comandos numerada aplicada em ordem, pausa com dono (anfitrião) e heartbeat durante contagem e pausa — o cliente recebe o spawn real já na contagem.",
+          "status": "concluido",
+          "titulo": "Paridade de controle do jogador remoto"
+        },
+        {
+          "descricao": "Testado entre computadores diferentes via LAN e Wi-Fi, além de uma máquina só com o cliente em 127.0.0.1; dica de conexão documentada no README.",
+          "status": "concluido",
+          "titulo": "Multiplayer testado entre computadores"
         }
       ],
       "nome": "Multiplayer LAN"
@@ -300,17 +355,17 @@
           "titulo": "Logging configurável"
         },
         {
-          "descricao": "Progresso salvo em JSON.",
+          "descricao": "Memória persistente em progresso/: recorde.json, nivel_atual.json e skin_personalizada/, com autosave ao bater recorde, avançar de nível e salvar a skin, ícone de disquete por ~2 s e migração do territorio_save.json antigo.",
           "status": "concluido",
           "titulo": "Salvamento automático"
         },
         {
-          "descricao": "Instalação e inicialização para Ubuntu.",
+          "descricao": "Instalação e inicialização para Linux/macOS: verifica e instala Python compatível (3.9–3.13, alvo 3.12) com aviso de sudo e convite a inspecionar o código-fonte, e autoatualiza o jogo a partir do GitHub a cada execução preservando progresso, save e skin.",
           "status": "concluido",
           "titulo": "Script iniciar.sh"
         },
         {
-          "descricao": "Criado iniciar.bat (CRLF + .gitattributes) com ambiente virtual .venv e limpeza opcional de __pycache__ em iniciar.bat e iniciar.sh.",
+          "descricao": "Criado iniciar.bat (CRLF + .gitattributes) com ambiente virtual .venv, verificação e instalação automática de Python compatível (winget ou instalador oficial do python.org), autoatualização do jogo a partir do GitHub preservando o progresso e limpeza opcional de __pycache__ em iniciar.bat e iniciar.sh.",
           "status": "concluido",
           "titulo": "Script iniciar.bat para Windows e limpeza de __pycache__"
         },
@@ -333,6 +388,21 @@
           "descricao": "Mapeamento dos fundos de assets/sprites/backgrounds (incl. bg.menu_gif, o GIF animado de 49 frames), entradas de skins natalinas (path: null), limpeza de cache no reload, list_sprites(), validate_assets() e preload automático.",
           "status": "concluido",
           "titulo": "Evolução do sprites.json e SpriteManager"
+        },
+        {
+          "descricao": "Disquete desenhado no canto da tela por ~2 segundos sempre que recorde, nível ou skin são salvos automaticamente, sem bloquear a partida.",
+          "status": "concluido",
+          "titulo": "Ícone de autosave"
+        },
+        {
+          "descricao": "iniciar.bat e iniciar.sh verificam se há Python compatível (3.9–3.13) e instalam a versão alvo 3.12 automaticamente se faltar: winget ou instalador oficial do python.org no Windows; apt/dnf/pacman no Linux com aviso de sudo e convite a inspecionar o código-fonte; Homebrew sem sudo no macOS.",
+          "status": "concluido",
+          "titulo": "Instalação automática de Python nos scripts"
+        },
+        {
+          "descricao": "A cada execução, iniciar.bat e iniciar.sh comparam a versão local com a do GitHub e atualizam o jogo se estiver desatualizado (git pull fast-forward ou zip do repositório), preservando progresso/, territorio_save.json, skin personalizada e .venv. Sem internet, avisa e inicia a versão local.",
+          "status": "concluido",
+          "titulo": "Autoatualização do jogo nos scripts"
         }
       ],
       "nome": "Sistema, Câmera e Infraestrutura"
@@ -406,16 +476,41 @@
           "titulo": "Minimapa no HUD",
           "descricao": "Minimapa no canto da tela com as posições de todas as entidades e a coloração do território; atualizado na v1.3.41 junto com os coletáveis e o fundo do menu.",
           "status": "concluido"
+        },
+        {
+          "descricao": "Depois de criar a skin, o desenho real aparece no card PERSONALIZADA da tela de seleção, com o mesmo recorte circular da partida, atualizando ao voltar do editor sem reiniciar o jogo.",
+          "status": "concluido",
+          "titulo": "Desenho no card PERSONALIZADA"
+        },
+        {
+          "descricao": "Selecionar Personalizada sem ter desenhado não inicia mais a partida: abre o editor com o aviso 'Para usar a skin personalizada, primeiro você precisa desenhá-la!'.",
+          "status": "concluido",
+          "titulo": "Personalizada sem desenho redireciona ao editor"
+        },
+        {
+          "descricao": "Segurar o Backspace apaga continuamente nos campos de nickname e IP do anfitrião (temporizador próprio, sem afetar outros inputs), parando ao soltar, trocar de campo ou perder o foco.",
+          "status": "concluido",
+          "titulo": "Apagar contínuo no nickname e no IP"
+        },
+        {
+          "descricao": "O alerta de perigo e o selo SELECIONADO usavam símbolos que as fontes do jogo não têm e apareciam como caixinha; agora são triângulo de aviso e check desenhados com primitivas.",
+          "status": "concluido",
+          "titulo": "Ícones desenhados no lugar de glifos ausentes"
+        },
+        {
+          "descricao": "Botão '?' no canto inferior direito com pulso de coração só na inicialização (~5 s) e brilho sutil persistente; abre modal com a equipe do Grupo 9, Walter Henrique <whsv> em destaque como desenvolvedor principal, data da apresentação 11/12/2026 e data da última atualização.",
+          "status": "concluido",
+          "titulo": "Botão de Créditos na tela inicial"
         }
       ],
       "nome": "UI / UX e Identidade"
     }
   ],
   "metadata": {
-    "data_atualizacao": "2026-12-10",
+    "data_atualizacao": "2026-12-12",
     "icone": "📊",
     "subtitulo": "Projeto PaperWorlds",
     "titulo": "Atualização de Progresso",
-    "versao": "1.4.5"
+    "versao": "1.6.0"
   }
 }

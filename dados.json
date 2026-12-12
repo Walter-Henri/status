@@ -21,7 +21,7 @@
           "titulo": "ARCHITECTURE.md"
         },
         {
-          "descricao": "701 linhas com badge v1.6.0, imagens reais do jogo (menu, gameplay, lobby, vitória, derrota, seleção de skin, editor de skin personalizada), como jogar, tabela de coletáveis com efeitos e durações, as 27 fases, aviso de projeto em evolução aceitando reportes de bugs, dicas e críticas, e contagem real de testes (280 passed).",
+          "descricao": "701 linhas com badge v1.6.2, imagens reais do jogo (menu, gameplay, lobby, vitória, derrota, seleção de skin, editor de skin personalizada), como jogar, tabela de coletáveis com efeitos e durações, as 27 fases, aviso de projeto em evolução aceitando reportes de bugs, dicas e críticas, e contagem real de testes (280 passed).",
           "status": "concluido",
           "titulo": "README.md"
         },
@@ -76,9 +76,9 @@
           "titulo": "Roteiro de apresentação"
         },
         {
-          "descricao": "Código e documentação enviados para github.com/Walter-Henri/Paper.io: memória persistente e correções (v1.5.0), autoatualização nos scripts e botão de créditos (v1.6.0), commits em português com [skip ci], autor Walter-Henri.",
+          "descricao": "Código e documentação enviados para github.com/Walter-Henri/Paper.io: memória persistente e correções (v1.5.0), autoatualização nos scripts, botão de créditos (v1.6.0) e redesenho do botão de créditos no padrão visual do jogo (v1.6.2), commits em português com [skip ci], autor Walter-Henri.",
           "status": "concluido",
-          "titulo": "Pushes ao GitHub (v1.5.0 e v1.6.0)"
+          "titulo": "Pushes ao GitHub (v1.5.0 a v1.6.2)"
         },
         {
           "descricao": "Correção de bugs avança +2 no PATCH; nova feature avança +1 no MINOR e zera o PATCH; feature com correções relacionadas prioriza o MINOR. Aplicada em 1.4.5 → 1.5.0 (progresso/autosave) → 1.6.0 (créditos).",
@@ -86,7 +86,7 @@
           "titulo": "Regra de versionamento do projeto"
         },
         {
-          "descricao": "dados.json do painel atualizado para a v1.6.0 com as features, correções e contadores recentes (280 testes, 35 módulos).",
+          "descricao": "dados.json do painel atualizado para a v1.6.2 com as features, correções e contadores recentes (280 testes, 35 módulos).",
           "status": "concluido",
           "titulo": "Painel de status atualizado (dados.json)"
         }
@@ -224,14 +224,14 @@
           "titulo": "Correção dos menus do Tema Padrão"
         },
         {
-          "titulo": "Músicas do jogo e do menu",
           "descricao": "AudioManager toca música de fundo com pygame.mixer.music: music_menu.ogg no menu e music_jogo.ogg na partida, em loop e volume 0.15; tecla M alterna o som.",
-          "status": "concluido"
+          "status": "concluido",
+          "titulo": "Músicas do jogo e do menu"
         },
         {
-          "titulo": "Combo Expansão + Bomba",
           "descricao": "Com a Expansão ativa, o raio da Bomba dobra junto (90 px × size_multiplier): a Bomba conquista uma área maior. Coletar o mesmo efeito reinicia o tempo, sem acumular.",
-          "status": "concluido"
+          "status": "concluido",
+          "titulo": "Combo Expansão + Bomba"
         },
         {
           "descricao": "Raio do personagem 9 → 11 (+22% no diâmetro) e rastro acompanhando (largura 5 → 6), com cabeças de todas as skins alinhadas em 28 px de diâmetro — inclusive a personalizada, que era menor — para visualizar melhor as skins. Expansão dobra a partir do novo base (raio 22).",
@@ -468,14 +468,14 @@
           "titulo": "Redesign responsivo dos menus e pop-ups (ui_theme.py)"
         },
         {
-          "titulo": "Sprites originais criados pela equipe",
           "descricao": "Ícones SVG dos coletáveis e artes dos menus criados pela equipe; arquivo KENNEY_LICENSE.txt removido do repositório e referências a Kenney retiradas dos sprites. As fontes Kenney Future continuam em uso.",
-          "status": "concluido"
+          "status": "concluido",
+          "titulo": "Sprites originais criados pela equipe"
         },
         {
-          "titulo": "Minimapa no HUD",
           "descricao": "Minimapa no canto da tela com as posições de todas as entidades e a coloração do território; atualizado na v1.3.41 junto com os coletáveis e o fundo do menu.",
-          "status": "concluido"
+          "status": "concluido",
+          "titulo": "Minimapa no HUD"
         },
         {
           "descricao": "Depois de criar a skin, o desenho real aparece no card PERSONALIZADA da tela de seleção, com o mesmo recorte circular da partida, atualizando ao voltar do editor sem reiniciar o jogo.",
@@ -498,7 +498,7 @@
           "titulo": "Ícones desenhados no lugar de glifos ausentes"
         },
         {
-          "descricao": "Botão '?' no canto inferior direito com pulso de coração só na inicialização (~5 s) e brilho sutil persistente; abre modal com a equipe do Grupo 9, Walter Henrique <whsv> em destaque como desenvolvedor principal, data da apresentação 11/12/2026 e data da última atualização.",
+          "descricao": "Botão '? CRÉDITOS' retangular no padrão visual dos botões do menu (sprite amarelo do COMO JOGAR, gradiente e brilho) no canto inferior direito, com pulso de coração só na inicialização (~5 s) e brilho sutil persistente; abre modal com a equipe do Grupo 9, Walter Henrique <whsv> em destaque como desenvolvedor principal, data da apresentação 11/12/2026 e data da última atualização.",
           "status": "concluido",
           "titulo": "Botão de Créditos na tela inicial"
         }
@@ -511,6 +511,6 @@
     "icone": "📊",
     "subtitulo": "Projeto PaperWorlds",
     "titulo": "Atualização de Progresso",
-    "versao": "1.6.0"
+    "versao": "1.6.2"
   }
 }

@@ -21,7 +21,7 @@
           "titulo": "ARCHITECTURE.md"
         },
         {
-          "descricao": "701 linhas com badge v1.6.6, imagens reais do jogo (menu, gameplay, lobby, vitória, derrota, seleção de skin, editor de skin personalizada), como jogar, tabela de coletáveis com efeitos e durações, as 27 fases, aviso de projeto em evolução aceitando reportes de bugs, dicas e críticas, e contagem real de testes (286 passed).",
+          "descricao": "701 linhas com badge v1.7.0, imagens reais do jogo (menu, gameplay, lobby, vitória, derrota, seleção de skin, editor de skin personalizada), como jogar, tabela de coletáveis com efeitos e durações, as 27 fases, aviso de projeto em evolução aceitando reportes de bugs, dicas e críticas, e contagem real de testes (297 passed).",
           "status": "concluido",
           "titulo": "README.md"
         },
@@ -31,7 +31,7 @@
           "titulo": "DOCUMENTACAO.md"
         },
         {
-          "descricao": "286 testes pytest, 0 falhas.",
+          "descricao": "297 testes pytest, 0 falhas.",
           "status": "concluido",
           "titulo": "Suite de testes automatizados"
         },
@@ -76,9 +76,9 @@
           "titulo": "Roteiro de apresentação"
         },
         {
-          "descricao": "Código e documentação enviados para github.com/Walter-Henri/Paper.io: memória persistente e correções (v1.5.0), autoatualização nos scripts, botão de créditos (v1.6.0), redesenhos do botão de créditos (v1.6.2 e v1.6.6) e rastro/território nas cores da skin personalizada (v1.6.4), commits em português com [skip ci], autor Walter-Henri.",
+          "descricao": "Código e documentação enviados para github.com/Walter-Henri/Paper.io: memória persistente e correções (v1.5.0), autoatualização nos scripts, botão de créditos e redesenhos (v1.6.0 a v1.6.6), rastro/território nas cores da skin (v1.6.4) e coletável Retorno + recompensa pelo líder (v1.7.0), commits em português com [skip ci], autor Walter-Henri.",
           "status": "concluido",
-          "titulo": "Pushes ao GitHub (v1.5.0 a v1.6.6)"
+          "titulo": "Pushes ao GitHub (v1.5.0 a v1.7.0)"
         },
         {
           "descricao": "Correção de bugs avança +2 no PATCH; nova feature avança +1 no MINOR e zera o PATCH; feature com correções relacionadas prioriza o MINOR. Aplicada em 1.4.5 → 1.5.0 (progresso/autosave) → 1.6.0 (créditos).",
@@ -86,7 +86,7 @@
           "titulo": "Regra de versionamento do projeto"
         },
         {
-          "descricao": "dados.json do painel atualizado para a v1.6.6 com as features, correções e contadores recentes (286 testes, 35 módulos).",
+          "descricao": "dados.json do painel atualizado para a v1.7.0 com as features, correções e contadores recentes (297 testes, 35 módulos).",
           "status": "concluido",
           "titulo": "Painel de status atualizado (dados.json)"
         }
@@ -257,6 +257,16 @@
           "descricao": "Rastro e área conquistada herdam as cores reais do desenho da skin personalizada: primária é a cor mais frequente e secundária a segunda mais frequente (antes era a média dos pixels, que gerava cor inexistente no personagem). Território na primária escurecida, rastro em três passadas, minimapa/ranque/HUD acompanhando; prévia do editor fiel à partida.",
           "status": "concluido",
           "titulo": "Rastro e território nas cores da skin personalizada"
+        },
+        {
+          "descricao": "Sétimo coletável, raro (peso 2 contra 10, no máximo 1 no chão): ao coletar fica guardado e, com Espaço, a cabeça volta à borda do território fechando o rastro como conquista normal. Não consome dentro do território, não salva morte já decidida e morrer perde o guardado. Bots ativam sob ameaça; LAN sincronizado pelo anfitrião.",
+          "status": "concluido",
+          "titulo": "Coletável Retorno (âncora)"
+        },
+        {
+          "descricao": "O 1º do ranque ganha coroa dourada após 10 s de partida, com pelo menos 300 células e 25% a mais que o segundo. Quem elimina o líder recebe coletável aleatório imediato e +1 vida se estiver faltando. Bots miram o líder sem perder a sobrevivência; LAN decidido pelo anfitrião.",
+          "status": "concluido",
+          "titulo": "Recompensa pelo líder"
         }
       ],
       "nome": "Gameplay, Bots e Mapas"
@@ -512,10 +522,10 @@
     }
   ],
   "metadata": {
-    "data_atualizacao": "2026-12-12",
+    "data_atualizacao": "2026-12-20",
     "icone": "📊",
     "subtitulo": "Projeto PaperWorlds",
     "titulo": "Atualização de Progresso",
-    "versao": "1.6.6"
+    "versao": "1.7.0"
   }
 }

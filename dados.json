@@ -21,7 +21,7 @@
           "titulo": "ARCHITECTURE.md"
         },
         {
-          "descricao": "701 linhas com badge v1.7.4, imagens reais do jogo (menu, gameplay, lobby, vitória, derrota, seleção de skin, editor de skin personalizada), como jogar, tabela de coletáveis com efeitos e durações, as 27 fases, aviso de projeto em evolução aceitando reportes de bugs, dicas e críticas, e contagem real de testes (309 passed).",
+          "descricao": "701 linhas com badge v1.8.0, imagens reais do jogo (menu, gameplay, lobby, vitória, derrota, seleção de skin, editor de skin personalizada), como jogar, tabela de coletáveis com efeitos e durações, as 27 fases, aviso de projeto em evolução aceitando reportes de bugs, dicas e críticas, e contagem real de testes (314 passed).",
           "status": "concluido",
           "titulo": "README.md"
         },
@@ -31,7 +31,7 @@
           "titulo": "DOCUMENTACAO.md"
         },
         {
-          "descricao": "309 testes pytest, 0 falhas.",
+          "descricao": "314 testes pytest, 0 falhas.",
           "status": "concluido",
           "titulo": "Suite de testes automatizados"
         },
@@ -76,9 +76,9 @@
           "titulo": "Roteiro de apresentação"
         },
         {
-          "descricao": "Código e documentação enviados para github.com/Walter-Henri/Paper.io: memória persistente e correções (v1.5.0), autoatualização nos scripts, botão de créditos e redesenhos (v1.6.0 a v1.6.6), rastro/território nas cores da skin (v1.6.4) e coletável Retorno + recompensa pelo líder (v1.7.0) e pop-up ensinando a usar o Retorno (v1.7.2), commits em português com [skip ci], autor Walter-Henri e âncora do Retorno redesenhada com efeito de teletransporte (v1.7.4).",
+          "descricao": "Código e documentação enviados para github.com/Walter-Henri/Paper.io: memória persistente e correções (v1.5.0), autoatualização nos scripts, botão de créditos e redesenhos (v1.6.0 a v1.6.6), rastro/território nas cores da skin (v1.6.4) e coletável Retorno + recompensa pelo líder (v1.7.0) e pop-up ensinando a usar o Retorno (v1.7.2), commits em português com [skip ci], autor Walter-Henri e âncora do Retorno redesenhada com efeito de teletransporte (v1.7.4) e combos entre itens com remoção do tema Natalino (v1.8.0).",
           "status": "concluido",
-          "titulo": "Pushes ao GitHub (v1.5.0 a v1.7.4)"
+          "titulo": "Pushes ao GitHub (v1.5.0 a v1.8.0)"
         },
         {
           "descricao": "Correção de bugs avança +2 no PATCH; nova feature avança +1 no MINOR e zera o PATCH; feature com correções relacionadas prioriza o MINOR. Aplicada em 1.4.5 → 1.5.0 (progresso/autosave) → 1.6.0 (créditos).",
@@ -86,7 +86,7 @@
           "titulo": "Regra de versionamento do projeto"
         },
         {
-          "descricao": "dados.json do painel atualizado para a v1.7.4 com as features, correções e contadores recentes (309 testes, 35 módulos).",
+          "descricao": "dados.json do painel atualizado para a v1.8.0 com as features, correções e contadores recentes (314 testes, 35 módulos).",
           "status": "concluido",
           "titulo": "Painel de status atualizado (dados.json)"
         }
@@ -267,6 +267,11 @@
           "descricao": "O 1º do ranque ganha coroa dourada após 10 s de partida, com pelo menos 300 células e 25% a mais que o segundo. Quem elimina o líder recebe coletável aleatório imediato e +1 vida se estiver faltando. Bots miram o líder sem perder a sobrevivência; LAN decidido pelo anfitrião.",
           "status": "concluido",
           "titulo": "Recompensa pelo líder"
+        },
+        {
+          "descricao": "Bomba Colossal, Deslize Turbo (6× na barreira), Campo Gravitacional, Vórtice, Âncora Blindada, Implosão, Visão de Águia e Aríete balanceado, com banner e partículas nas cores dos dois itens. Tema Natalino removido (restam Padrão, Arte e Arte GIF).",
+          "status": "concluido",
+          "titulo": "Combos entre itens (8 combos)"
         }
       ],
       "nome": "Gameplay, Bots e Mapas"
@@ -526,6 +531,6 @@
     "icone": "📊",
     "subtitulo": "Projeto PaperWorlds",
     "titulo": "Atualização de Progresso",
-    "versao": "1.7.4"
+    "versao": "1.8.0"
   }
 }
